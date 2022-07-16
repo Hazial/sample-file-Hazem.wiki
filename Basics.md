@@ -4,6 +4,6 @@ IBSU
 MBA Degree
 ## Workplace
 ### Vault Hill
-Content writing
-Copywriting
+Content writing  
+Copywriting  
 Blog writing
